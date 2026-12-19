@@ -1,0 +1,25 @@
+{
+  "name": "ssh-key-lint",
+  "version": "0.1.0",
+  "description": "Zero-dependency local SSH key, authorized_keys, allowed_signers, and ssh_config security & post-quantum readiness linter",
+  "type": "module",
+  "bin": {
+    "ssh-key-lint": "./bin/ssh-key-lint.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node ./bin/ssh-key-lint.mjs --dir ./examples/sample-ssh"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ssh",
+    "security",
+    "linter",
+    "post-quantum",
+    "openssh",
+    "cli"
+  ],
+  "license": "MIT"
+}
